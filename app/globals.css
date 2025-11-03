@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --yelp-red: #d32323;
+  --yelp-red-dark: #b71f1f;
+  --yelp-red-light: #e74c3c;
+}
+
+body {
+  color: #333;
+  background: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+@layer utilities {
+  .text-yelp-red {
+    color: var(--yelp-red);
+  }
+  
+  .bg-yelp-red {
+    background-color: var(--yelp-red);
+  }
+  
+  .hover\:bg-yelp-red-dark:hover {
+    background-color: var(--yelp-red-dark);
+  }
+  
+  .border-yelp-red {
+    border-color: var(--yelp-red);
+  }
+}
+
